@@ -1,0 +1,6 @@
+{
+  "name": "Deadline Guardian AI",
+  "description": "An AI-powered productivity rescue companion that helps users plan, prioritize, and complete tasks before deadlines are missed using a Deadline Risk Engine and Panic Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
